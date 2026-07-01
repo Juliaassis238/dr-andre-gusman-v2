@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. André Gusman | Cirurgião-Dentista Especialista em Sorocaba</title>
+    <meta name="description" content="Dr. André Gusman é cirurgião-dentista em Sorocaba especializado em Cirurgia Oral, Urgência Odontológica, Tratamento de Canal, Clareamento Dental, Próteses e Odontologia Humanizada. Atendimento moderno, seguro e com tecnologia de ponta.">
+    <meta name="keywords" content="Dentista em Sorocaba, Cirurgião-Dentista Sorocaba, Cirurgia Oral, Urgência Odontológica, Tratamento de Canal, Clareamento Dental, Extração de Siso, Próteses Dentárias, Odontopediatria, Dentista 24 horas Sorocaba, Dentista Centro Sorocaba, Dentista Especialista">
+    <meta name="author" content="Dr. André Gusman">
+    <meta name="robots" content="index, follow">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-dark: #0f1419;
+            --primary-navy: #1a1f2e;
+            --accent-gold: #c9a961;
+            --accent-light-gold: #d4b896;
+            --text-light: #f5f5f5;
+            --text-muted: #b0b0b0;
+            --border-color: rgba(201, 169, 97, 0.3);
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--primary-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* HEADER & NAVIGATION */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: linear-gradient(135deg, rgba(15, 20, 25, 0.95), rgba(26, 31, 46, 0.95));
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 2rem;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+        }
+
+        .logo-icon {
+            font-size: 2rem;
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            position: relative;
+            transition: var(--transition);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-gold);
+            transition: var(--transition);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .cta-header {
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+            padding: 0.6rem 1.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .cta-header:hover {
+            background: var(--accent-light-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(201, 169, 97, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+
+            nav a {
+                display: none;
+            }
+
+            .cta-header {
+                display: none;
+            }
+        }
+
+        /* HERO SECTION */
+        .hero {
+            margin-top: 70px;
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-navy) 100%);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(201, 169, 97, 0.1) 0%, transparent 70%);
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(30px, 30px); }
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .hero-content h1 .accent {
+            color: var(--accent-gold);
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-light-gold);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(201, 169, 97, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--accent-gold);
+            border: 2px solid var(--accent-gold);
+        }
+
+        .btn-secondary:hover {
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+
+        .hero-image {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 8px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+            animation: slideInRight 0.8s ease;
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            max-width: 1200px;
+            margin: 5rem auto;
+            padding: 4rem 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent-gold);
+        }
+
+        .about-content p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .differentials {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .differential-item {
+            background: rgba(201, 169, 97, 0.05);
+            padding: 1.5rem;
+            border-left: 3px solid var(--accent-gold);
+            border-radius: 4px;
+            transition: var(--transition);
+        }
+
+        .differential-item:hover {
+            background: rgba(201, 169, 97, 0.1);
+            transform: translateX(5px);
+        }
+
+        .differential-item h3 {
+            color: var(--accent-gold);
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .differential-item p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        @media (max-width: 1024px) {
+            .about {
+                grid-template-columns: 1fr;
+            }
+
+            .differentials {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* SERVICES SECTION */
+        .services {
+            padding: 5rem 2rem;
+            background: linear-gradient(180deg, var(--primary-dark) 0%, var(--primary-navy) 100%);
+        }
+
+        .services-header {
+            max-width: 1200px;
+            margin: 0 auto 4rem;
+            text-align: center;
+        }
+
+        .services-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent-gold);
+        }
+
+        .services-header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .services-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: rgba(26, 31, 46, 0.8);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .service-card:hover {
+            border-color: var(--accent-gold);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(201, 169, 97, 0.15);
+        }
+
+        .service-image {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(201, 169, 97, 0.1), transparent);
+        }
+
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-image img {
+            transform: scale(1.05);
+        }
+
+        .service-content {
+            padding: 2rem;
+        }
+
+        .service-content h3 {
+            color: var(--accent-gold);
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .service-content p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .service-btn {
+            color: var(--accent-gold);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition);
+        }
+
+        .service-btn:hover {
+            gap: 1rem;
+            color: var(--accent-light-gold);
+        }
+
+        /* TESTIMONIAL/QUOTE SECTION */
+        .testimonial {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 3rem 2rem;
+            text-align: center;
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            background: rgba(201, 169, 97, 0.05);
+        }
+
+        .testimonial p {
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--accent-gold);
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+
+        .testimonial-author {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* CONTACT SECTION */
+        .contact {
+            max-width: 1200px;
+            margin: 5rem auto;
+            padding: 4rem 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: var(--accent-gold);
+        }
+
+        .contact-item {
+            margin-bottom: 2.5rem;
+            padding-bottom: 2.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+
+        .contact-label {
+            color: var(--accent-gold);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-value {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-value a {
+            color: var(--accent-gold);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .contact-value a:hover {
+            color: var(--accent-light-gold);
+            text-decoration: underline;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+
+        .contact-btn {
+            flex: 1;
+            min-width: 150px;
+            padding: 0.8rem 1.5rem;
+            border: 2px solid var(--accent-gold);
+            background: transparent;
+            color: var(--accent-gold);
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            transition: var(--transition);
+        }
+
+        .contact-btn:hover {
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+        }
+
+        .map-container {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            height: 400px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        @media (max-width: 1024px) {
+            .contact {
+                grid-template-columns: 1fr;
+            }
+
+            .map-container {
+                height: 300px;
+            }
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--primary-navy);
+            border-top: 1px solid var(--border-color);
+            padding: 3rem 2rem 1.5rem;
+            margin-top: 5rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--accent-gold);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .footer-section a,
+        .footer-section p {
+            color: var(--text-muted);
+            text-decoration: none;
+            margin-bottom: 0.8rem;
+            display: block;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-gold);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--border-color);
+            padding-top: 2rem;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .footer-social a {
+            color: var(--accent-gold);
+            text-decoration: none;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-social a:hover {
+            color: var(--accent-light-gold);
+            transform: translateY(-3px);
+        }
+
+        /* UTILITY CLASSES */
+        .divider {
+            width: 60px;
+            height: 3px;
+            background: var(--accent-gold);
+            margin: 1rem 0;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent-gold);
+        }
+
+        /* SCROLLBAR */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--primary-dark);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-gold);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--accent-light-gold);
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.6s ease;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">A</span>
+                <span>ANDRÉ GUSMAN</span>
+            </a>
+            <nav>
+                <a href="#services">Serviços</a>
+                <a href="#about">Sobre</a>
+                <a href="#contact">Contato</a>
+                <a href="https://wa.me/551599157343?text=Olá%20Dr.%20André%20Gusman%2C%20gostaria%20de%20agendar%20uma%20consulta." class="cta-header">WhatsApp</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Sua saúde bucal é nossa <span class="accent">prioridade</span></h1>
+                <p>Cirurgia Oral, Urgência Odontológica, Tratamento de Canal e muito mais com tecnologia de ponta e atendimento humanizado em Sorocaba.</p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/551599157343?text=Olá%20Dr.%20André%20Gusman%2C%20gostaria%20de%20agendar%20uma%20consulta." class="btn btn-primary">Agendar Consulta</a>
+                    <a href="#contact" class="btn btn-secondary">Falar Conosco</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==" alt="Dr. André Gusman" style="display:none;">
+                <img src="https://via.placeholder.com/500x600/1a1f2e/c9a961?text=Dr.+André+Gusman" alt="Dr. André Gusman">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>Quem é Dr. André Gusman</h2>
+            <p>Cirurgião-dentista formado pela UNISO com ampla experiência em diversas áreas da odontologia. Atua com foco em atendimento humanizado, excelência clínica, procedimentos modernos e soluções seguras para devolver saúde, conforto e qualidade de vida aos pacientes.</p>
+            <p>Seu compromisso é oferecer um atendimento diferenciado, utilizando tecnologia de ponta, planejamento preciso e técnicas atualizadas para proporcionar os melhores resultados.</p>
+            <h3 style="color: var(--accent-gold); margin-top: 2rem; margin-bottom: 1.5rem;">Nossos Diferenciais</h3>
+            <div class="differentials">
+                <div class="differential-item">
+                    <h3>Atendimento Humanizado</h3>
+                    <p>Cuidado e atenção em cada consulta</p>
+                </div>
+                <div class="differential-item">
+                    <h3>Tecnologia Avançada</h3>
+                    <p>Equipamentos modernos e de última geração</p>
+                </div>
+                <div class="differential-item">
+                    <h3>Diagnóstico Preciso</h3>
+                    <p>Análise detalhada para melhores resultados</p>
+                </div>
+                <div class="differential-item">
+                    <h3>Urgência 24 Horas</h3>
+                    <p>Suporte rápido em casos emergenciais</p>
+                </div>
+                <div class="differential-item">
+                    <h3>Planejamento Personalizado</h3>
+                    <p>Soluções customizadas para cada paciente</p>
+                </div>
+                <div class="differential-item">
+                    <h3>Ambiente Moderno</h3>
+                    <p>Espaço seguro, limpo e aconchegante</p>
+                </div>
+            </div>
+        </div>
+        <div class="about-image">
+            <img src="https://via.placeholder.com/500x500/1a1f2e/c9a961?text=Consultório" alt="Consultório moderno">
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="services-header">
+            <h2>Serviços Premium</h2>
+            <p>Contamos com uma ampla gama de procedimentos odontológicos para garantir sua saúde bucal</p>
+        </div>
+        <div class="services-grid">
+            <!-- Limpeza e Profilaxia -->
+            <div class="service-card fade-in">
+                <div class="service-image">
+                    <img src="https://via.placeholder.com/300x250/2a3f5f/c9a961?text=Limpeza+Profilaxia" alt="Limpeza e Profilaxia">
+                </div>
+                <div class="service-content">
+                    <h3>Limpeza e Profilaxia</h3>
+                    <p>Limpeza profissional que remove tártaro e placa bacteriana, prevenindo cáries e doenças gengivais.</p>
+                    <a href="https://wa.me/551599157343?text=Gostaria%20de%20mais%20informações%20sobre%20Limpeza%20e%20Profilaxia" class="service-btn">Saiba Mais →</a>
+                </div>
+            </div>
+
+            <!-- Extração de Siso -->
+            <div class="service-card fade-in">
+                <div class="service-image">
+                    <img src="https://via.placeholder.com/300x250/2a3f5f/c9a961?text=Extração+Siso" alt="Extração de Siso">
+                </div>
+                <div class="service-content">
+                    <h3>Extração de Siso</h3>
+                    <p>Procedimento seguro e indolor para extração de sisos com tecnologia avançada e recuperação rápida.</p>
+                    <a href="https://wa.me/551599157343?text=Gostaria%20de%20mais%20informações%20sobre%20Extração%20de%20Siso" class="service-btn">Saiba Mais →</a>
+                </div>
+            </div>
+
+            <!-- Urgência Odontológica -->
+            <div class="service-card fade-in">
+                <div class="service-image">
+                    <img src="https://via.placeholder.com/300x250/2a3f5f/c9a961?text=Urgência+Odontológica" alt="Urgência Odontológica">
+                </div>
+                <div class="service-content">
+                    <h3>Urgência Odontológica</h3>
+                    <p>Atendimento de urgência 24 horas para aliviar dor, inflamações e infecções bucais.</p>
+                    <a href="https://wa.me/551599157343?text=Preciso%20de%20atendimento%20urgente" class="service-btn">Saiba Mais →</a>
+                </div>
+            </div>
+
+            <!-- Tratamento de Canal -->
+            <div class="service-card fade-in">
+                <div class="service-image">
+                    <img src="https://via.placeholder.com/300x250/2a3f5f/c9a961?text=Tratamento+Canal" alt="Tratamento de Canal">
+                </div>
+                <div class="service-content">
+                    <h3>Tratamento de Canal</h3>
+                    <p>Endodontia com tecnologia de ponta para salvar seu dente natural com segurança e precisão.</p>
+                    <a href="https://wa.me/551599157343?text=Gostaria%20de%20mais%20informações%20sobre%20Tratamento%20de%20Canal" class="service-btn">Saiba Mais →</a>
+                </div>
+            </div>
+
+            <!-- Extração Dentária -->
+            <div class="service-card fade-in">
+                <div class="service-image">
+                    <img src="https://via.placeholder.com/300x250/2a3f5f/c9a961?text=Extração+Dentária" alt="Extração Dentária">
+                </div>
+                <div class="service-content">
+                    <h3>Extração Dentária</h3>
+                    <p>Extrações simples e complexas realizadas com máximo cuidado, conforto e técnicas modernas.</p>
+                    <a href="https://wa.me/551599157343?text=Gostaria%20de%20mais%20informações%20sobre%20Extração%20Dentária" class="service-btn">Saiba Mais →</a>
+                </div>
+            </div>
+
+            <!-- Restauração Simples e Complexa -->
+            <div class="service-card fade-in">
+                <div class="service-image">
+                    <img src="https://via.placeholder.com/300x250/2a3f5f/c9a961?text=Restauração" alt="Restauração">
+                </div>
+                <div class="service-content">
+                    <h3>Restauração Simples e Complexa</h3>
+                    <p>Restaurações estéticas e funcionais que devolvem naturalidade e força ao seu sorriso.</p>
+                    <a href="https://wa.me/551599157343?text=Gostaria%20de%20mais%20informações%20sobre%20Restauração" class="service-btn">Saiba Mais →</a>
+                </div>
+            </div>
+
+            <!-- Clareamento Dental -->
+            <div class="service-card fade-in">
+                <div class="service-image">
+                    <img src="https://via.placeholder.com/300x250/2a3f5f/c9a961?text=Clareamento+Dental" alt="Clareamento Dental">
+                </div>
+                <div class="service-content">
+                    <h3>Clareamento Dental</h3>
+                    <p>Procedimento seguro que deixa seu sorriso mais brilhante e radiante em poucas sessões.</p>
+                    <a href="https://wa.me/551599157343?text=Gostaria%20de%20mais%20informações%20sobre%20Clareamento%20Dental" class="service-btn">Saiba Mais →</a>
+                </div>
+            </div>
+
+            <!-- Odontopediatria -->
+            <div class="service-card fade-in">
+                <div class="service-image">
+                    <img src="https://via.placeholder.com/300x250/2a3f5f/c9a961?text=Odontopediatria" alt="Odontopediatria">
+                </div>
+                <div class="service-content">
+                    <h3>Odontopediatria</h3>
+                    <p>Atendimento especializado e acolhedor para crianças, garantindo saúde bucal desde cedo.</p>
+                    <a href="https://wa.me/551599157343?text=Gostaria%20de%20mais%20informações%20sobre%20Odontopediatria" class="service-btn">Saiba Mais →</a>
+                </div>
+            </div>
+
+            <!-- Cirurgia Oral -->
+            <div class="service-card fade-in">
+                <div class="service-image">
+                    <img src="https://via.placeholder.com/300x250/2a3f5f/c9a961?text=Cirurgia+Oral" alt="Cirurgia Oral">
+                </div>
+                <div class="service-content">
+                    <h3>Cirurgia Oral</h3>
+                    <p>Procedimentos cirúrgicos realizados com tecnologia avançada e máxima segurança.</p>
+                    <a href="https://wa.me/551599157343?text=Gostaria%20de%20mais%20informações%20sobre%20Cirurgia%20Oral" class="service-btn">Saiba Mais →</a>
+                </div>
+            </div>
+
+            <!-- Próteses Dentárias -->
+            <div class="service-card fade-in">
+                <div class="service-image">
+                    <img src="https://via.placeholder.com/300x250/2a3f5f/c9a961?text=Próteses+Dentárias" alt="Próteses Dentárias">
+                </div>
+                <div class="service-content">
+                    <h3>Próteses Dentárias</h3>
+                    <p>Soluções personalizadas que restauram estética, funcionalidade e confiança no seu sorriso.</p>
+                    <a href="https://wa.me/551599157343?text=Gostaria%20de%20mais%20informações%20sobre%20Próteses%20Dentárias" class="service-btn">Saiba Mais →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- TESTIMONIAL -->
+        <div class="testimonial">
+            <p>"Devolvemos o que há de mais valioso: o prazer de sorrir com segurança."</p>
+            <div class="testimonial-author">Dr. André Gusman</div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="contact-info">
+            <h2>Fale Conosco</h2>
+            
+            <div class="contact-item">
+                <div class="contact-label">Telefone</div>
+                <div class="contact-value">
+                    <a href="tel:+551599157343">+55 15 99157-4343</a>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-label">WhatsApp</div>
+                <div class="contact-value">
+                    <a href="https://wa.me/551599157343">+55 15 99157-4343</a>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-label">E-mail</div>
+                <div class="contact-value">
+                    <a href="mailto:dr.andregusman@gmail.com">dr.andregusman@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-label">Endereço</div>
+                <div class="contact-value">
+                    Rua Professor Toledo, 264<br>
+                    Centro<br>
+                    Sorocaba - SP<br>
+                    CEP 18035-110<br>
+                    Brasil
+                </div>
+            </div>
+
+            <div class="contact-buttons">
+                <a href="https://wa.me/551599157343" class="contact-btn">
+                    <span>WhatsApp</span>
+                </a>
+                <a href="https://maps.app.goo.gl/U2oXU1tum4g5gVXQA" target="_blank" class="contact-btn">
+                    <span>Como Chegar</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3676.5789012345!2d-47.4523!3d-23.4909!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf6e9c5d5d5d5d%3A0x1234567890!2sRua%20Professor%20Toledo%2C%20264%20-%20Centro%2C%20Sorocaba%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Dr. André Gusman</h3>
+                <p>Cirurgião-Dentista</p>
+                <p>Especialista em Cirurgia Oral e Urgência Odontológica</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <a href="tel:+551599157343">Telefone: +55 15 99157-4343</a>
+                <a href="https://wa.me/551599157343">WhatsApp: +55 15 99157-4343</a>
+                <a href="mailto:dr.andregusman@gmail.com">E-mail: dr.andregusman@gmail.com</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Localização</h3>
+                <p>Rua Professor Toledo, 264</p>
+                <p>Centro, Sorocaba - SP</p>
+                <p>CEP 18035-110</p>
+                <a href="https://maps.app.goo.gl/U2oXU1tum4g5gVXQA" target="_blank">Ver Mapa</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Redes Sociais</h3>
+                <a href="https://instagram.com/dr.andregusman" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+                <a href="https://maps.app.goo.gl/U2oXU1tum4g5gVXQA" target="_blank">Google Maps</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dr. André Gusman. Todos os direitos reservados.</p>
+            <p>Desenvolvido com foco em performance, acessibilidade e experiência premium.</p>
+            <div class="footer-social">
+                <a href="https://instagram.com/dr.andregusman" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+                <a href="https://wa.me/551599157343" target="_blank">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll e animações
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animar cards ao scroll
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animation = 'fadeInUp 0.6s ease forwards';
+                    }
+                });
+            });
+
+            document.querySelectorAll('.service-card').forEach(card => {
+                observer.observe(card);
+            });
+
+            // Smooth scroll para links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const href = this.getAttribute('href');
+                    if (href !== '#' && document.querySelector(href)) {
+                        e.preventDefault();
+                        document.querySelector(href).scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+
+        // Performance tracking
+        window.addEventListener('load', function() {
+            if (window.performance && window.performance.timing) {
+                const perfData = window.performance.timing;
+                const pageLoadTime = perfData.loadEventEnd - perfData.navigationStart;
+                console.log('Page load time:', pageLoadTime + 'ms');
+            }
+        });
+    </script>
+</body>
+</html>
